@@ -1,5 +1,4 @@
 # Workflow
-**4ositive Android Project**에서는 아래와 같은 흐름으로 작업을 진행합니다.
 
 0. 해야할 작업들을 issue tab에 적어둡니다.
 1. issue tab에 있는 이슈 중에 본인이 작업할 이슈를 골라서 해당 이슈 처리할 것임을 댓글로 표시합니다. (ex: "작업중")
