@@ -1,1 +1,1 @@
-🐳 4ositive Wiki 입니다!
+🐳 4sitive Wiki 입니다!
